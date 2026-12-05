@@ -1,0 +1,16 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.zaanux.footballmanager'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.zaanux.footballmanager"
+        minSdk 21
+        targetSdk 34
+        versionCode 3
+        versionName "3.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
